@@ -3,6 +3,8 @@ IT ENABLES USERS TO BUY CLOTHES AND ELECTRICAL DEVICES
 ONLINE. IT OFFERS A WIDE RANGE OF PRODUCTS CATEGORIES
 USERS CAN ADD PRODUCTS TO THEIR WISHLIST. APPLICATION 
 WAS DESIGNED USING MVVM ARCHITECTURE PATTERN
+
+
 ![1](https://github.com/mennaMohamedY/e-commerce/assets/62669827/d93dd79e-e75b-48b2-9d5b-7924f19ba306)
 ![2](https://github.com/mennaMohamedY/e-commerce/assets/62669827/6e95cef0-a3ec-48da-95ba-13c7a84c2ebf)
 ![3](https://github.com/mennaMohamedY/e-commerce/assets/62669827/8106dc0f-61f1-417b-be78-88d429610d3a)
